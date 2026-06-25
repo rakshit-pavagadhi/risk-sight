@@ -1,0 +1,47 @@
+{
+  "info": {
+    "name": "RiskSight API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Create Quote",
+      "request": {
+        "method": "POST",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "url": { "raw": "http://localhost:3000/quotes", "protocol": "http", "host": [ "localhost" ], "port": "3000", "path": [ "quotes" ] },
+        "body": { "mode": "raw", "raw": "{\n  \"customer\": \"Acme Corp\",\n  \"project\": \"Skyscraper Build\",\n  \"estimated_value\": 5000000\n}" }
+      }
+    },
+    {
+      "name": "2. Analyze Quote",
+      "request": {
+        "method": "POST",
+        "url": { "raw": "http://localhost:3000/quotes/REPLACE_WITH_ID/analyze", "protocol": "http", "host": [ "localhost" ], "port": "3000", "path": [ "quotes", "REPLACE_WITH_ID", "analyze" ] }
+      }
+    },
+    {
+      "name": "3. Get All Quotes",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:3000/quotes", "protocol": "http", "host": [ "localhost" ], "port": "3000", "path": [ "quotes" ] }
+      }
+    },
+    {
+      "name": "4. Get Quote By ID",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:3000/quotes/REPLACE_WITH_ID", "protocol": "http", "host": [ "localhost" ], "port": "3000", "path": [ "quotes", "REPLACE_WITH_ID" ] }
+      }
+    },
+    {
+      "name": "5. Update Quote Status",
+      "request": {
+        "method": "PATCH",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "url": { "raw": "http://localhost:3000/quotes/REPLACE_WITH_ID/status", "protocol": "http", "host": [ "localhost" ], "port": "3000", "path": [ "quotes", "REPLACE_WITH_ID", "status" ] },
+        "body": { "mode": "raw", "raw": "{\n  \"status\": \"In Review\"\n}" }
+      }
+    }
+  ]
+}
